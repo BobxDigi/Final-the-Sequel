@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Contact • SkyNova</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SkyNova — retro-inspired AI drone website." />
+    <link rel="stylesheet" href="css/style.css" />
+
+
+  <meta name="author" content="Joseph Johnson" />
+  <meta name="keywords" content="SkyNova, AI drone, retro, 1950s, Holo-Follow, concept" /></head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="SkyNova Home">SkyNova<span class="tm">™</span></a>
+        <nav aria-label="Primary">
+          <ul class="nav">
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+  <main id="main" class="wrap">
+    <h1>Contact</h1>
+    <p>Have feedback or want to join the launch list? Send us a note.</p>
+
+    <form class="form" action="#" method="post" aria-label="Contact form">
+      <div class="row">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="Your name" />
+      </div>
+      <div class="row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com" />
+      </div>
+      <div class="row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+      </div>
+      <button class="btn btn-dark" type="submit">Send</button>
+    </form>
+
+    <p class="smallprint">Note: This is a class demo; form submission is not wired to a backend.</p>
+  
+    <p>Email us at <a href="mailto:info@skynova.com">info@skynova.com</a></p>
+
+  </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="wrap footer-inner">
+        <p>© <span id="y"></span> SkyNova. Designed with a love for mid‑century modern.</p>
+        <nav aria-label="Footer">
+          <a href="index.html">Home</a> • <a href="about.html">About</a> •
+          <a href="features.html">Features</a> • <a href="gallery.html">Gallery</a> •
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    </footer>
+
+</body>
+</html>
